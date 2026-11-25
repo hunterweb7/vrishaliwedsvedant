@@ -478,8 +478,8 @@ svg.defs{position:absolute;width:0;height:0;overflow:hidden}
 .reel-grp>li{flex:none;width:var(--tw)}
 @keyframes reelL{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
 @keyframes reelR{from{transform:translate3d(-50%,0,0)}to{transform:translate3d(0,0,0)}}
-@media (hover:hover){.reel-view:hover .reel-row{animation-play-state:paused}}
-.reel-view:focus-within .reel-row,.reel.hold .reel-row,html.locked .reel-row{animation-play-state:paused}
+/* the reels keep moving under the mouse; they pause only for the photo viewer, a finger held on them, or keyboard focus */
+.reel-view:has(:focus-visible) .reel-row,.reel.hold .reel-row,html.locked .reel-row{animation-play-state:paused}
 @media (min-width:900px){.reel-row{--dur:112s}.reel-row.b{--dur:126s}}
 .g-btn{position:relative;display:block;width:100%;padding:0;border:0;background:var(--sage-d);cursor:zoom-in;aspect-ratio:2/3;overflow:hidden;border-radius:999px 999px 18px 18px;box-shadow:var(--shadow);-webkit-tap-highlight-color:transparent}
 .g-btn.pill{border-radius:999px}
